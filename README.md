@@ -20,3 +20,7 @@ The report shows MD5 values for four live logs and a SHA-256 value for a disk-im
 The review was limited to the report and its embedded screenshots. The original logs and disk image were unavailable for an independent check, and the collection lacked a complete timed record and chain-of-custody documentation. The clearest finding is that the web server recorded scanning activity. The available excerpts leave the earlier shell sessions and their lasting effects unresolved.
 
 The source report is retained locally and is not included in this repository.
+## Supporting notes
+
+- [Methodology](docs/methodology.md)
+- [Forensic timeline](docs/timeline.md)
