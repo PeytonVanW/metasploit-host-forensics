@@ -42,6 +42,10 @@ From Figure 3 (p. 5) of the local report, this crop shows one timestamped Samba 
 
 Figure 2 (p. 4) shows a count of 108,099 lines matching an address pattern in the Apache access log; the pattern is masked. The command searched for the pattern anywhere in each line, so the count cannot reliably be attributed to one client or scanner. The individual requests are not shown.
 
+![HTTP response fragment](metasploitable-figure2-404-user-agent.png)
+
+Figure 2 (p. 4) of the local report shows a 404 status, response size of 294, and part of a Chrome-style user agent from one displayed record. The crop omits the request, timestamp, client, and marker. It does not show the other records or identify their source.
+
 ![Reported MD5 values for four logs](metasploitable-figure5-log-hashes.png)
 
 Figure 5 (p. 7) of the local Host Forensic Analysis report shows MD5 values for four logs. This crop records the displayed values. It does not independently verify the logs or establish their provenance, the machine's power state, or clone integrity.
