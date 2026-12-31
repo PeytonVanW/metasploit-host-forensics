@@ -87,4 +87,10 @@ Another crop from Figure 3 (p. 5) of the local report shows a timestamped sudo r
 
 Figure 3 (p. 4) of the local report shows three Samba listing rows: two zero-byte entries and one 811-byte entry. An IP portion of one filename is masked. The command and other entries are omitted. The excerpt shows only these displayed sizes, not a complete log inventory or absence of activity.
 
+### Account entries
+
+![Redacted account-list excerpt](metasploitable-figure4-account-tail-redacted.png)
+
+Figure 4 (p. 6) of the local report shows the last three displayed /etc/passwd entries. The prompt is masked. This excerpt does not establish an account's creation, a complete account history, persistence or malicious activity.
+
 The remaining findings above are not illustrated here yet. The local report and its embedded images remain the cited source; the report itself is not included.
