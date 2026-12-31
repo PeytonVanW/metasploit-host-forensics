@@ -38,6 +38,10 @@ Figure 4 (p. 6) shows a count of 59 from a search for files modified in the prec
 
 From Figure 3 (p. 5) of the local report, this crop shows one timestamped Samba startup entry. It does not establish log completeness, other service activity or an attack.
 
+![DistCC startup entry](metasploitable-figure3-distccd-start-redacted.png)
+
+Another crop from Figure 3 (p. 5) of the local report shows one timestamped DistCC daemon startup entry. The version and build details are masked. The excerpt does not establish log completeness, other service activity or an attack.
+
 ![Redacted Apache log count](metasploitable-figure2-count-redacted.png)
 
 Figure 2 (p. 4) shows a count of 108,099 lines matching an address pattern in the Apache access log; the pattern is masked. The command searched for the pattern anywhere in each line, so the count cannot reliably be attributed to one client or scanner. The individual requests are not shown.
