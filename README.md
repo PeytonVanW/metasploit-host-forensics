@@ -32,7 +32,11 @@ Figure 1 (p. 2) of the local Host Forensic Analysis report shows filtered TCP ou
 
 ![File search count of 59](metasploitable-figure4-file-count.png)
 
-Figure 4 (p. 6) shows a count of 59 from a search for files modified in the preceding 120 minutes on one filesystem. It is not an inventory of every change since boot and does not establish malicious activity or authorship. The file list is omitted.
+Figure 4 (p. 6) shows a count of 59 from a search for files modified in the preceding 120 minutes on one filesystem. It is not an inventory of every change since boot and does not establish malicious activity or authorship. The file list is omitted from this crop.
+
+![Two file-list lines](metasploitable-figure4-file-list-excerpt.png)
+
+Another crop from Figure 4 (p. 6) of the local report shows two timestamped listing lines for /etc/mtab and /etc/tomcat5.5/catalina.policy. The command and other entries are omitted. The excerpt does not establish the count, an exhaustive inventory, authorship or malicious activity.
 
 ![Timestamped smbd startup entry](metasploitable-figure3-smbd-start.png)
 
