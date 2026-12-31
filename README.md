@@ -38,4 +38,8 @@ This excerpt from Figure 4 on page 6 shows a count of 59 from a search for files
 
 This crop is from Figure 3 on page 5 of the local Host Forensic Analysis report. It shows one timestamped Samba startup entry; it does not establish log completeness, other service activity, or an attack.
 
+![Redacted Apache log count](metasploitable-figure2-count-redacted.png)
+
+This crop is from Figure 2 on page 4 of the local Host Forensic Analysis report. It shows a count of 108,099 lines matching an address pattern in the Apache access log; the pattern is masked here. The command searched for the pattern anywhere in each line, so the count cannot reliably be attributed to one client or scanner. It does not show the individual requests.
+
 The remaining findings above are not illustrated here yet. The local report and its embedded images remain the cited source; the report itself is not included.
