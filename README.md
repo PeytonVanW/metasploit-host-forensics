@@ -24,3 +24,10 @@ The source report is retained locally and is not included in this repository.
 
 - [Methodology](docs/methodology.md)
 - [Forensic timeline](docs/timeline.md)
+## Evidence excerpt
+
+![Filtered connection output with no data rows](metasploitable-figure1-connections.png)
+
+This crop is from Figure 1 on page 2 of the local Host Forensic Analysis report. The filtered TCP output shows headers but no connection rows at collection time. The crop omits the listening-service list above it. It does not establish whether sessions were active earlier, and it does not show the process list.
+
+The other findings above are not illustrated in this repository yet. The local report and its embedded images remain the cited source; the report is not included here.
