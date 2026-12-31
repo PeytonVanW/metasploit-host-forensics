@@ -34,4 +34,8 @@ This crop is from Figure 1 on page 2 of the local Host Forensic Analysis report.
 
 This excerpt from Figure 4 on page 6 shows a count of 59 from a search for files modified in the preceding 120 minutes on one filesystem. It is not an inventory of every change since boot and does not establish malicious activity or authorship. The file list is not included in this crop.
 
+![Timestamped smbd startup entry](metasploitable-figure3-smbd-start.png)
+
+This crop is from Figure 3 on page 5 of the local Host Forensic Analysis report. It shows one timestamped Samba startup entry; it does not establish log completeness, other service activity, or an attack.
+
 The remaining findings above are not illustrated here yet. The local report and its embedded images remain the cited source; the report itself is not included.
