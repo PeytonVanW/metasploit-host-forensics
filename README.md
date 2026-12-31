@@ -62,11 +62,15 @@ Figure 2 (p. 4) shows a count of 108,099 lines matching an address pattern in th
 
 Figure 2 (p. 4) of the local report shows a 404 status, response size of 294, and part of a Chrome-style user agent from one displayed record. The crop omits the request, timestamp, client, and marker. It does not show the other records or identify their source.
 
-### Reported log hashes
+### Reported hashes
 
 ![Reported MD5 values for four logs](metasploitable-figure5-log-hashes.png)
 
 Figure 5 (p. 7) of the local Host Forensic Analysis report shows MD5 values for four logs. This crop records the displayed values. It does not independently verify the logs or establish their provenance, the machine's power state, or clone integrity.
+
+![Reported SHA-256 output](metasploitable-figure5-clone-sha256.png)
+
+Another crop from Figure 5 (p. 7) shows the SHA-256 output that the report attributes to a disk-image clone. The file path is omitted, so the excerpt does not independently identify the file or verify it against the source. It does not establish the machine's power state.
 
 ### Authentication log
 
