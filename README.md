@@ -26,9 +26,13 @@ The source report is retained locally and is not included in this repository.
 - [Forensic timeline](docs/timeline.md)
 ## Evidence excerpts
 
+### Connections at collection
+
 ![Filtered connection output with no data rows](metasploitable-figure1-connections.png)
 
 Figure 1 (p. 2) of the local Host Forensic Analysis report shows filtered TCP output with headers but no connection rows at collection time. The crop omits the listening-service list above it. It does not establish whether sessions were active earlier or show the process list.
+
+### File search
 
 ![File search count of 59](metasploitable-figure4-file-count.png)
 
@@ -38,6 +42,8 @@ Figure 4 (p. 6) shows a count of 59 from a search for files modified in the prec
 
 Another crop from Figure 4 (p. 6) of the local report shows two timestamped listing lines for /etc/mtab and /etc/tomcat5.5/catalina.policy. The command and other entries are omitted. The excerpt does not establish the count, an exhaustive inventory, authorship or malicious activity.
 
+### Service startup entries
+
 ![Timestamped smbd startup entry](metasploitable-figure3-smbd-start.png)
 
 From Figure 3 (p. 5) of the local report, this crop shows one timestamped Samba startup entry. It does not establish log completeness, other service activity or an attack.
@@ -45,6 +51,8 @@ From Figure 3 (p. 5) of the local report, this crop shows one timestamped Samba 
 ![DistCC startup entry](metasploitable-figure3-distccd-start-redacted.png)
 
 Another crop from Figure 3 (p. 5) of the local report shows one timestamped DistCC daemon startup entry. The version and build details are masked. The excerpt does not establish log completeness, other service activity or an attack.
+
+### Apache access log
 
 ![Redacted Apache log count](metasploitable-figure2-count-redacted.png)
 
@@ -54,12 +62,25 @@ Figure 2 (p. 4) shows a count of 108,099 lines matching an address pattern in th
 
 Figure 2 (p. 4) of the local report shows a 404 status, response size of 294, and part of a Chrome-style user agent from one displayed record. The crop omits the request, timestamp, client, and marker. It does not show the other records or identify their source.
 
+### Reported log hashes
+
 ![Reported MD5 values for four logs](metasploitable-figure5-log-hashes.png)
 
 Figure 5 (p. 7) of the local Host Forensic Analysis report shows MD5 values for four logs. This crop records the displayed values. It does not independently verify the logs or establish their provenance, the machine's power state, or clone integrity.
 
+### Authentication log
+
 ![Redacted authentication log record](metasploitable-figure3-auth-command-redacted.png)
 
 Another crop from Figure 3 (p. 5) of the local report shows a timestamped sudo record for a Samba log-directory listing. The hostname, invoking account, terminal and working directory are masked. This entry records the displayed command; it does not establish the complete log history or prove an attack.
+
+
+
+
+### Samba listing
+
+![Redacted Samba log listing](metasploitable-figure3-samba-list-redacted.png)
+
+Figure 3 (p. 4) of the local report shows three Samba listing rows: two zero-byte entries and one 811-byte entry. An IP portion of one filename is masked. The command and other entries are omitted. The excerpt shows only these displayed sizes, not a complete log inventory or absence of activity.
 
 The remaining findings above are not illustrated here yet. The local report and its embedded images remain the cited source; the report itself is not included.
