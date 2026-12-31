@@ -54,4 +54,8 @@ Figure 2 (p. 4) of the local report shows a 404 status, response size of 294, an
 
 Figure 5 (p. 7) of the local Host Forensic Analysis report shows MD5 values for four logs. This crop records the displayed values. It does not independently verify the logs or establish their provenance, the machine's power state, or clone integrity.
 
+![Redacted authentication log record](metasploitable-figure3-auth-command-redacted.png)
+
+Another crop from Figure 3 (p. 5) of the local report shows a timestamped sudo record for a Samba log-directory listing. The hostname, invoking account, terminal and working directory are masked. This entry records the displayed command; it does not establish the complete log history or prove an attack.
+
 The remaining findings above are not illustrated here yet. The local report and its embedded images remain the cited source; the report itself is not included.
