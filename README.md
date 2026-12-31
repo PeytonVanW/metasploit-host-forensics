@@ -24,22 +24,22 @@ The source report is retained locally and is not included in this repository.
 
 - [Methodology](docs/methodology.md)
 - [Forensic timeline](docs/timeline.md)
-## Evidence excerpt
+## Evidence excerpts
 
 ![Filtered connection output with no data rows](metasploitable-figure1-connections.png)
 
-This crop is from Figure 1 on page 2 of the local Host Forensic Analysis report. The filtered TCP output shows headers but no connection rows at collection time. The crop omits the listening-service list above it. It does not establish whether sessions were active earlier, and it does not show the process list.
+Figure 1 (p. 2) of the local Host Forensic Analysis report shows filtered TCP output with headers but no connection rows at collection time. The crop omits the listening-service list above it. It does not establish whether sessions were active earlier or show the process list.
 
 ![File search count of 59](metasploitable-figure4-file-count.png)
 
-This excerpt from Figure 4 on page 6 shows a count of 59 from a search for files modified in the preceding 120 minutes on one filesystem. It is not an inventory of every change since boot and does not establish malicious activity or authorship. The file list is not included in this crop.
+Figure 4 (p. 6) shows a count of 59 from a search for files modified in the preceding 120 minutes on one filesystem. It is not an inventory of every change since boot and does not establish malicious activity or authorship. The file list is omitted.
 
 ![Timestamped smbd startup entry](metasploitable-figure3-smbd-start.png)
 
-This crop is from Figure 3 on page 5 of the local Host Forensic Analysis report. It shows one timestamped Samba startup entry; it does not establish log completeness, other service activity, or an attack.
+From Figure 3 (p. 5) of the local report, this crop shows one timestamped Samba startup entry. It does not establish log completeness, other service activity or an attack.
 
 ![Redacted Apache log count](metasploitable-figure2-count-redacted.png)
 
-This crop is from Figure 2 on page 4 of the local Host Forensic Analysis report. It shows a count of 108,099 lines matching an address pattern in the Apache access log; the pattern is masked here. The command searched for the pattern anywhere in each line, so the count cannot reliably be attributed to one client or scanner. It does not show the individual requests.
+Figure 2 (p. 4) shows a count of 108,099 lines matching an address pattern in the Apache access log; the pattern is masked. The command searched for the pattern anywhere in each line, so the count cannot reliably be attributed to one client or scanner. The individual requests are not shown.
 
 The remaining findings above are not illustrated here yet. The local report and its embedded images remain the cited source; the report itself is not included.
